@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}{{ film.titre }}{% endblock %}
+
+{% block content %}
+<a href="{{ url_for('index') }}">← Retour</a>
+
+<div class="film-header">
+    <div class="film-poster-large">
+        {% if film.affiche_url %}
+            <img src="{{ film.affiche_url }}" alt="{{ film.titre }}">
+        {% endif %}
+    </div>
+    <div class="film-meta">
+        <h1>{{ film.titre }}</h1>
+        <p>Réalisé par <strong>{{ film.realisateur }}</strong></p>
+        <p>{{ film.duree }} — {{ film.public }}</p>
+        <p>Versions : {{ film.versions | join(', ') }}</p>
+    </div>
+</div>
+{% endblock %}

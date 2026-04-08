@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}Films à l'affiche{% endblock %}
+
+{% block content %}
+<h1>Films à l'affiche ({{ films|length }})</h1>
+
+<form method="GET" action="{{ url_for('index') }}">
+    <input type="text" name="q" placeholder="Rechercher un film..." value="{{ query }}">
+
+    <select name="version">
+        <option value="">Toutes versions</option>
+        <option value="VF" {{ 'selected' if version == 'VF' }}>VF</option>
+        <option value="VO" {{ 'selected' if version == 'VO' }}>VO</option>
+    </select>
+
+    <select name="tri">
+        <option value="titre" {{ 'selected' if tri == 'titre' }}>Tri : A → Z</option>
+        <option value="duree" {{ 'selected' if tri == 'duree' }}>Tri : Durée</option>
+    </select>
+
+    <button type="submit">Rechercher</button>
+</form>
+
+<a href="{{ url_for('actualiser') }}" class="btn-refresh">⟳ Actualiser les données</a>
+
+<div class="film-grid">
+    {% for film in films %}
+    <a href="{{ url_for('film_detail', slug=film.url.rstrip('/').split('/')[-1]) }}" class="film-card">
+        <div class="film-poster">
+            {% if film.affiche_url %}
+                <img src="{{ film.affiche_url }}" alt="{{ film.titre }}">
+            {% else %}
+                <div class="no-poster">🎬</div>
+            {% endif %}
+        </div>
+        <div class="film-info">
+            <h2>{{ film.titre }}</h2>
+            <p>{{ film.realisateur }}</p>
+            <span>{{ film.duree }}</span>
+            {% for v in film.versions %}
+                <span class="badge">{{ v }}</span>
+            {% endfor %}
+        </div>
+    </a>
+    {% endfor %}
+</div>
+
+{% if not films %}
+<p>Aucun film trouvé.</p>
+{% endif %}
+{% endblock %}
