@@ -14,8 +14,20 @@
     <div class="film-meta">
         <h1>{{ film.titre }}</h1>
         <p>Réalisé par <strong>{{ film.realisateur }}</strong></p>
-        <p>{{ film.duree }} — {{ film.public }}</p>
-        <p>Versions : {{ film.versions | join(', ') }}</p>
+        <h3>Synopsis</h3>
+        <p>{{ film.description }}</p>
+        <h3>Informations</h3>
+        <ul class="film-info-list">
+            <li>Durée : {{ film.duree }}</li>
+            <li>Public : {{ film.public }}</li>
+            <li>Genres : {{ film.genres }}</li>
+            <li>Date de sortie : {{ film.date_sortie }}</li>
+        </ul>
+
+        <h3>Bande-annonce</h3>
+        <iframe width="560" height="315" src="{{ film.bande_annonce_url }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p>OH NOOOO 😱 Le navigateur bloque l'intégration du lecteur YouTube ?! 😭</p>
+        <p>Alors allez la regardez directement sur YouTube <a target="_blank" href="{{ film.bande_annonce_url }}">cette URL</a> !</p>
     </div>
 </div>
 {% endblock %}

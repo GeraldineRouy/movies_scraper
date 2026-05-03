@@ -1,14 +1,18 @@
 [
   {
-    "titre": "Ceux qui comptent",
-    "realisateur": "Jean-Baptiste Léonetti",
-    "duree": "1h40",
+    "titre": "C’est quoi l’amour ?",
+    "realisateur": "Fabien Gorgeart",
+    "duree": "1h48",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR25Y2A/340X0PIA.jpg",
-    "url": "https://www.amis-du-cinema.com/film/ceux-qui-comptent/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRZSGBP/SQ4KBW0D.jpg",
+    "url": "https://www.amis-du-cinema.com/film/cest-quoi-lamour/",
+    "description": "Marguerite n’a aucune raison de refuser à Fred, son ex-mari, la demande en nullité de leur mariage à l’Église. Elle est même heureuse d’apprendre que Fred projette de se remarier avec Chloé, sa nouvelle compagne. Pour démontrer aux autorités ecclésiastiques que leur union n’avait aucune raison d’être, les ex-époux s’embarquent dans une enquête sur leur propre passé... ce qui ne manque pas de faire resurgir des sentiments qu’ils croyaient éteints depuis longtemps…",
+    "date_sortie": "6 mai 2026",
+    "genres": "Comédie, Drame",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=ZJVKd8KQTLA&autoplay=1"
   },
   {
     "titre": "Cocorico 2",
@@ -19,7 +23,11 @@
       "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR2PRYH/NB2I95CQ.jpg",
-    "url": "https://www.amis-du-cinema.com/film/cocorico-2/"
+    "url": "https://www.amis-du-cinema.com/film/cocorico-2/",
+    "description": "Après avoir découvert la vérité sur leurs origines, grâce à des tests ADN aux résultats pour le moins surprenants, les Bouvier-Sauvage et les Martin décident d’enterrer la hache de guerre, pour organiser le mariage de leurs enfants. Mais c’était sans compter sur un imprévu de taille : un cousin de Frédéric a été retrouvé grâce aux tests… Révélant que les résultats étaient erronés. Les deux familles vont découvrir que leurs ancêtres n’ont pas fini de les surprendre !",
+    "date_sortie": "8 avril 2026",
+    "genres": "Comédie",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=N_3V1gRVA5Q&autoplay=1"
   },
   {
     "titre": "Compostelle",
@@ -30,18 +38,26 @@
       "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRQ8NMR/9470UBYJ.jpg",
-    "url": "https://www.amis-du-cinema.com/film/compostelle/"
+    "url": "https://www.amis-du-cinema.com/film/compostelle/",
+    "description": "Fred et Adam, un adolescent en rupture, ne se connaissent pas. Pourtant, grâce à une association, ils entreprennent ensemble le pèlerinage de Saint-Jacques-de-Compostelle. Elle cherche à apaiser son passé, il tente de canaliser sa colère et son sentiment d’abandon. Au fil des kilomètres, entre affrontements et instants suspendus, un lien fragile se tisse. Face aux épreuves du chemin, chacun découvre en lui une force insoupçonnée.",
+    "date_sortie": "1 avril 2026",
+    "genres": "Drame, Comédie",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=kqRnl4LgObM&autoplay=1"
   },
   {
-    "titre": "Edmond et Lucy – La Forêt, c’est l’aventure",
-    "realisateur": "NARBOUX François",
-    "duree": "45min.",
+    "titre": "Festival du film de rando Histoires & Crapahutes – Saison 3",
+    "realisateur": "BRIARD Coline, DE WINDT Marion, LALOY Judith et 2 autres",
+    "duree": "2h10",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR3KS2D/L73ZKJTK.jpg",
-    "url": "https://www.amis-du-cinema.com/film/edmond-et-lucy-la-foret-cest-laventure/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR15PE5/6BS6P2XR.jpg",
+    "url": "https://www.amis-du-cinema.com/film/festival-du-film-de-rando-histoires-crapahutes-saison-3/",
+    "description": "Le festival du film de rando Histoires & Crapahutes est de retour avec une saison 3 qui vous fera vivre l’aventure au féminin ! 3 films seront en sélection pour le prix du public (chaque salle vote à l’issue de la projection) : .- Une Montagne d’Espoir de Nicolas Lebenbojm - 52 mn, qui suit une infirmière et sa patiente, atteinte de troubles psychiatriques à la conquête du col du Thorong La au Népal.- Un Sentier à soi de Judith Laloy, Coline Briard, Marion De Windt - 25 mn, qui évoque le cheminement de 3 jeunes femmes en direction de Compostelle, chacune marchant pour des raisons différentes.- Via Alpina, sur les pas des pionnières de Zoé Lemaitre - 52 mn, qui nous conte le périple dans les Alpes de Zoé Lemaitre. Elle interroge des femmes sur leur rapport à la montagne, le long de son parcours.Chaque séance est animée par un des responsables du festival qui présente la genèse de chaque œuvre, et échange avec le public. La volonté est d’offrir une séance feel good d’environ 2h45, autour de la rando, sur fond de paysages grandioses, et d’aventures humaines inspirantes!En fin de séance, un vote pour le prix du public est organisé. Le film préféré des spectateurs sera désigné à l’issue de l’ensemble des votes de la tournée. La tournée de la saison 3 se déroule au printemps 2026.",
+    "date_sortie": "24 mars 2026",
+    "genres": "Documentaire",
+    "bande_annonce_url": ""
   },
   {
     "titre": "Juste une illusion",
@@ -51,11 +67,15 @@
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRD3OBY/VVKJYHFH.jpg",
-    "url": "https://www.amis-du-cinema.com/film/juste-une-illusion/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRD3OBY/LFCYAT99.jpg",
+    "url": "https://www.amis-du-cinema.com/film/juste-une-illusion/",
+    "description": "Nous sommes en 1985, Vincent, bientôt 13 ans, vit en banlieue parisienne dans une famille de la classe moyenne, entre un grand frère distant et des parents en conflit permanent. Alors qu’il n’est « déjà plus » un enfant et qu’il n’est « pas encore » un adulte nous allons partager ses questions et ses doutes sur l’identité, l’amitié, la famille, la religion, le désir et les premiers élans amoureux.",
+    "date_sortie": "15 avril 2026",
+    "genres": "Comédie, Drame",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=3NcTEeCZrY0&autoplay=1"
   },
   {
-    "titre": "L’Enfant du Désert",
+    "titre": "L’Enfant Du Désert",
     "realisateur": "Gilles de Maistre",
     "duree": "1h32",
     "public": "Tout public",
@@ -63,7 +83,11 @@
       "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR9SRYP/ZX8L9G8Z.jpg",
-    "url": "https://www.amis-du-cinema.com/film/lenfant-du-desert/"
+    "url": "https://www.amis-du-cinema.com/film/lenfant-du-desert/",
+    "description": "Sun, une jeune fille de 12 ans découvre que le récit de « l’enfant autruche perdu dans le désert » que lui raconte son grand-père depuis qu’elle est petite n’est pas un conte mais une histoire vraie. Face à ce mystère, assoiffée de réponses, elle part dans le désert du Sahara à la recherche de la vérité : qui était véritablement son grand-père et qui était ce petit garçon ? Elle découvre alors l’incroyable histoire d’Hadara, le petit enfant de tribu élevé par des autruches dans l’immensité saharienne. Issu d’une famille de nomades, Hadara est perdu dans le désert lors d’une tempête de sable à l’âge de 2 ans. Alors qu’il est voué à une mort certaine, le petit garçon est recueilli par un groupe d’autruches ! Elles vont lui permettre de survivre pendant 10 ans avant d’être retrouvé et ramené à sa famille.",
+    "date_sortie": "8 avril 2026",
+    "genres": "Familial, Aventure, Drame, Action",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=AT8z3SEDi1k&autoplay=1"
   },
   {
     "titre": "La Corde au cou",
@@ -71,66 +95,90 @@
     "duree": "1h45",
     "public": "Tout public",
     "versions": [
-      "VF",
-      "VO"
+      "VO",
+      "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRXVQ58/LXYQ1DV7.jpg",
-    "url": "https://www.amis-du-cinema.com/film/la-corde-au-cou/"
+    "url": "https://www.amis-du-cinema.com/film/la-corde-au-cou/",
+    "description": "Indianapolis, 1977. Ruiné par une faillite immobilière, Tony Kiritsis prend en otage Richard Hall, le courtier qu’il tient responsable de tous ses malheurs. L'entrepreneur lie autour du cou de sa victime un fil métallique attaché à un fusil de chasse, lequel fera feu si la police tente d'intervenir. L’incident attire l’attention des médias, puis la faveur de l'opinion publique américaine, alors que le kidnappeur exige une énorme somme d’argent et une excuse publique du grand patron de la Meridian Mortgage Company. Alors que la prise d’otage se transforme en un gigantesque cirque médiatique, Kiritsis perd lentement mais sûrement le contrôle de la situation.",
+    "date_sortie": "15 avril 2026",
+    "genres": "Thriller, Drame, Crime, Suspense, Policier",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=vWK_ZRWGmIU&autoplay=1"
   },
   {
-    "titre": "La Danse des renards",
-    "realisateur": "Valery Carnoy",
-    "duree": "1h32",
+    "titre": "La Femme de",
+    "realisateur": "David Roux",
+    "duree": "1h33",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRHVCRU/DD23AT99.jpg",
-    "url": "https://www.amis-du-cinema.com/film/la-danse-des-renards/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRKE2QG/MGCK6TKO.jpg",
+    "url": "https://www.amis-du-cinema.com/film/la-femme-de/",
+    "description": "Voilà Marianne aujourd’hui : femme d’un riche industriel, enviée et admirée, épouse modèle et mère de famille dévouée. Elle va avoir 40 ans et le confort de la vaste demeure familiale a lentement refermé sur elle son piège impitoyable. Prisonnière d’un inextricable réseau d’obligations sociales, familiales et conjugales, complice de son propre effacement, elle a, sans même s’en apercevoir, renoncé à elle-même. Alors, quand resurgit l’ombre de son passé, une brèche s’ouvre. Une autre vie serait-elle possible ? Et à quel prix ?",
+    "date_sortie": "8 avril 2026",
+    "genres": "Drame",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=s6kKTFE5wf8&autoplay=1"
   },
   {
-    "titre": "La guerre des prix",
-    "realisateur": "Anthony Déchaux",
-    "duree": "1h36",
+    "titre": "La petite graine",
+    "realisateur": "Mathias Rifkiss et Colas Rifkiss",
+    "duree": "1h42",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRWD5N9/87GSH48Z.jpg",
-    "url": "https://www.amis-du-cinema.com/film/la-guerre-des-prix/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRI4XB1/THMTL0DV.jpg",
+    "url": "https://www.amis-du-cinema.com/film/la-petite-graine/",
+    "description": "Denis et Céline rêvent d’avoir un enfant. Après des années d’inséminations artificielles infructueuses, ils se lancent dans le plan de la dernière chance : demander à Piche, une vieille connaissance de lycée dont Denis était le souffre-douleur, de leur donner son sperme. Pourquoi lui ? Parce qu’il est le seul à avoir déjà mis Céline enceinte… A 17 ans, à la soirée d’Eglantine Despontin ! Mais l’irruption de ce célibataire endurci, farouchement anti-mômes, va finalement mettre en péril leur couple.",
+    "date_sortie": "15 avril 2026",
+    "genres": "Comédie, Drame",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=hthXjYdxoQ0&autoplay=1"
   },
   {
-    "titre": "Le Grand Bain",
-    "realisateur": "Gilles Lellouche",
-    "duree": "2h02",
+    "titre": "La Poupée",
+    "realisateur": "Sophie Beaulieu",
+    "duree": "1h20",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR1H788/9QAL380D.jpg",
-    "url": "https://www.amis-du-cinema.com/film/le-grand-bain/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR57C52/PXOZ4SLS.jpg",
+    "url": "https://www.amis-du-cinema.com/film/la-poupee/",
+    "description": "Rémi ne s’est pas remis d’un chagrin d’amour et depuis, il partage sa vie avec une poupée, Audrey. Cependant, le jour où Patricia, une intérimaire, arrive dans son entreprise, Audrey devient vivante. Les deux femmes vont bouleverser la vie de Rémi… pour le meilleur.",
+    "date_sortie": "22 avril 2026",
+    "genres": "Comédie, Romance",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=e3FUH3VKfHk&autoplay=1"
   },
   {
-    "titre": "Les enfants loups, Ame et Yuki",
-    "realisateur": "Mamoru Hosoda",
-    "duree": "1h57",
+    "titre": "Le Diable s’habille en Prada 2",
+    "realisateur": "David Frankel",
+    "duree": "1h59",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRJYOQ0/SXGF2U13.jpg",
-    "url": "https://www.amis-du-cinema.com/film/les-enfants-loups-ame-et-yuki/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRMCCOP/N15PX4DV.jpg",
+    "url": "https://www.amis-du-cinema.com/film/le-diable-shabille-en-prada-2/",
+    "description": "Près de vingt ans après, Meryl Streep, Anne Hathaway, Emily Blunt et Stanley Tucci reprennent leurs rôles emblématiques de Miranda, Andy, Emily et Nigel, et nous replongent dans l’univers impitoyable et glamour du magazine Runway et des rues new-yorkaises où l’élégance est une arme redoutable.",
+    "date_sortie": "29 avril 2026",
+    "genres": "Comédie, Drame",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=N8VuVMl9xq4&autoplay=1"
   },
   {
-    "titre": "Les Immortelles",
-    "realisateur": "Caroline Deruas",
-    "duree": "1h29",
+    "titre": "Les Contes du pommier",
+    "realisateur": "David Súkup, Jean-Claude Rozec, Leon Vidmar et 1 autre",
+    "duree": "1h10",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FROEEHC/8SFGTLSL.jpg",
-    "url": "https://www.amis-du-cinema.com/film/les-immortelles/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRDCV39/UKHPM05C.jpg",
+    "url": "https://www.amis-du-cinema.com/film/les-contes-du-pommier/",
+    "description": "Lors d'un séjour chez leur grand-père, Suzanne (8 ans) s'improvise conteuse pour illuminer la maison d'histoires imaginaires et merveilleuses qu'elle raconte à ses deux frères afin de combler l'absence de leur grand-mère.",
+    "date_sortie": "8 avril 2026",
+    "genres": "Animation, Drame, Fantastique, Comédie",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=uTo29HgfJSM&autoplay=1"
   },
   {
     "titre": "Les Rayons et les Ombres",
@@ -141,7 +189,11 @@
       "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR0WXNG/B7DCR3YJ.jpg",
-    "url": "https://www.amis-du-cinema.com/film/les-rayons-et-les-ombres/"
+    "url": "https://www.amis-du-cinema.com/film/les-rayons-et-les-ombres/",
+    "description": "Jean et Otto, un homme de presse français et un jeune francophile allemand, se battent pour la paix en Europe. La fille de Jean, Corinne, démarre une brillante carrière d'actrice de cinéma. Mais la guerre éclate et la France est occupée. Les deux amis ont un rôle majeur dans cette nouvelle France. Jean trouve la stature d'un grand patron de presse, ardent promoteur de la Collaboration avec l'occupant, Otto devient l'ambassadeur du Reich à Paris. Corinne, se trouve jetée dans la fosse aux lions…",
+    "date_sortie": "18 mars 2026",
+    "genres": "Drame, Histoire, Guerre, Familial",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=nFuivxY1Eog&autoplay=1"
   },
   {
     "titre": "Love on Trial",
@@ -152,29 +204,57 @@
       "VO"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRZG1XA/XTSS7CJT.jpg",
-    "url": "https://www.amis-du-cinema.com/film/love-on-trial/"
+    "url": "https://www.amis-du-cinema.com/film/love-on-trial/",
+    "description": "Jeune idole de la pop en pleine ascension, Mai commet l’irréparable : tomber amoureuse, malgré l’interdiction formelle inscrite dans son contrat. Lorsque sa relation éclate au grand jour, Mai est traînée par sa propre agence devant la justice. Confrontés à une machine implacable, les deux amants décident de se battre, non seulement pour leur avenir, mais pour défendre le droit le plus simple et le plus universel : celui d’aimer.",
+    "date_sortie": "18 février 2026",
+    "genres": "Drame, Romance, Musique, Musical",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=wO7oCVrCW90&autoplay=1"
   },
   {
-    "titre": "Orwell: 2+2=5",
-    "realisateur": "Raoul Peck",
-    "duree": "1h59",
-    "public": "Tout public",
-    "versions": [
-      "VO"
-    ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR93ZGQ/UKRGXQV7.jpg",
-    "url": "https://www.amis-du-cinema.com/film/orwell-225/"
-  },
-  {
-    "titre": "PAS PEUR DU BONHEUR",
-    "realisateur": "Ambroise Abondance",
-    "duree": "52min.",
+    "titre": "Marsupilami",
+    "realisateur": "Philippe Lacheau",
+    "duree": "1h39",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/ems_spectacle/240/0951/HC30050535.jpg?ts=1774943009",
-    "url": "https://www.amis-du-cinema.com/film/pas-peur-du-bonheur/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRY6XHP/FNCE64DV.jpg",
+    "url": "https://www.amis-du-cinema.com/film/marsupilami/",
+    "description": "Pour sauver son emploi, David accepte un plan foireux : ramener un mystérieux colis d’Amérique du Sud. Il se retrouve à bord d’une croisière avec son ex Tess, son fils Léo, et son collègue Stéphane, aussi benêt que maladroit, dont David se sert pour transporter le colis à sa place. Tout dérape lorsque ce dernier l’ouvre accidentellement : un adorable bébé Marsupilami apparaît et le voyage vire au chaos !",
+    "date_sortie": "4 février 2026",
+    "genres": "Comédie, Aventure, Familial",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=j9VfONE9nh4&autoplay=1"
+  },
+  {
+    "titre": "Michael",
+    "realisateur": "Antoine Fuqua",
+    "duree": "2h08",
+    "public": "Tout public",
+    "versions": [
+      "VF",
+      "VO"
+    ],
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRBLF1D/DNLGG7N5.jpg",
+    "url": "https://www.amis-du-cinema.com/film/michael/",
+    "description": "Michael dresse le portrait cinématographique de la vie et de l’héritage de l’un des artistes les plus influents de notre époque.  Le film raconte l’histoire de Michael Jackson au-delà de la musique, depuis la découverte d’un talent hors du commun en tant que leader des Jackson Five, jusqu’à l’artiste visionnaire dont l’ambition créative a alimenté une quête incessante pour devenir le plus grand artiste au monde.  Mettant en lumière sa vie hors scène et ses performances les plus emblématiques de ses débuts en solo, le film offre au public une place au premier rang pour découvrir Michael Jackson comme jamais auparavant.",
+    "date_sortie": "22 avril 2026",
+    "genres": "Drame, Biopic, Musique, Biographie, Musical",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=HRAXcqnMSRk&autoplay=1"
+  },
+  {
+    "titre": "Pacheû",
+    "realisateur": "Camille Llobet",
+    "duree": "1h00",
+    "public": "Tout public",
+    "versions": [
+      "VF"
+    ],
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRUJG0L/5AFKSJ48.jpg",
+    "url": "https://www.amis-du-cinema.com/film/pacheu/",
+    "description": "",
+    "date_sortie": "5 juillet 2023",
+    "genres": "Documentaire",
+    "bande_annonce_url": ""
   },
   {
     "titre": "Plus fort que moi",
@@ -182,45 +262,59 @@
     "duree": "2h01",
     "public": "Tout public",
     "versions": [
-      "VF",
       "VO"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRX4WIA/1RR9AW0D.jpg",
-    "url": "https://www.amis-du-cinema.com/film/plus-fort-que-moi/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRX4WIA/LKKXU5CQ.jpg",
+    "url": "https://www.amis-du-cinema.com/film/plus-fort-que-moi/",
+    "description": "Brillant et passionné de football, avec un avenir prometteur devant lui, la vie de John Davidson, 15 ans, semble s'effondrer en 1983 lorsqu'il est subitement atteint du syndrome de Gilles de La Tourette. Un film drôle, touchant, profondément humain, qui célèbre l’amitié et la vie tout en nous éclairant sur une maladie largement méconnue et incomprise.",
+    "date_sortie": "1 avril 2026",
+    "genres": "Drame, Biopic, Histoire, Biographie",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=1GWV-vIxTTQ&autoplay=1"
   },
   {
     "titre": "Pour le meilleur",
     "realisateur": "Marie-Castille Mention-Schaar",
-    "duree": "1h58",
+    "duree": "1h47",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRAX20E/LCDZ0YAG.jpg",
-    "url": "https://www.amis-du-cinema.com/film/pour-le-meilleur/"
+    "url": "https://www.amis-du-cinema.com/film/pour-le-meilleur/",
+    "description": "L’incroyable histoire d’amour entre Philippe Croizon, un homme privé de ses quatre membres et de Suzana, une femme qui va lui redonner l’énergie et la possibilité d’avoir encore des rêves, dont celui de traverser la Manche à la nage.",
+    "date_sortie": "22 avril 2026",
+    "genres": "Drame, Comédie, Histoire, Biographie",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=3FxNBd35Vus&autoplay=1"
   },
   {
-    "titre": "Projet dernière chance",
-    "realisateur": "Phil Lord et Christopher Miller",
-    "duree": "2h35",
-    "public": "Tout public",
-    "versions": [
-      "VF",
-      "VO"
-    ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRXIMSE/E04TOBYJ.jpg",
-    "url": "https://www.amis-du-cinema.com/film/projet-derniere-chance/"
-  },
-  {
-    "titre": "Qui brille au combat",
-    "realisateur": "Joséphine Japy",
-    "duree": "1h40",
+    "titre": "Que les gros salaires lèvent le doigt !",
+    "realisateur": "Denys Granier-Deferre",
+    "duree": "1h38",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRIPECQ/LLPGZW0D.jpg",
-    "url": "https://www.amis-du-cinema.com/film/qui-brille-au-combat/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR7K7TP/BOPWDLKO.jpg",
+    "url": "https://www.amis-du-cinema.com/film/que-les-gros-salaires-levent-le-doigt/",
+    "description": "André Joeuf est le patron d’un cabinet d’assurances. Il invite pour un week‐end tous ses employés dans sa maison de campagne. Mais derrière ce qui semble être une récompense, ce patron cynique cherche avant tout à déterminer lesquels de ses cadres (les « gros salaires » ) il devra licencier afin de préserver son entreprise.",
+    "date_sortie": "3 novembre 1982",
+    "genres": "Comédie, Drame, satirique",
+    "bande_annonce_url": ""
+  },
+  {
+    "titre": "Romería",
+    "realisateur": "Carla Simón",
+    "duree": "1h52",
+    "public": "Avertissement",
+    "versions": [
+      "VO"
+    ],
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR9DDWP/L27DSCJT.jpg",
+    "url": "https://www.amis-du-cinema.com/film/romeria/",
+    "description": "Afin d’obtenir un document d’état civil pour ses études supérieures, Marina, adoptée depuis l’enfance, doit renouer avec une partie de sa véritable famille. Guidée par le journal intime de sa mère qui ne l’a jamais quittée, elle se rend sur la côte atlantique et rencontre tout un pan de sa famille paternelle qu’elle ne connaît pas. L’arrivée de Marina va faire ressurgir le passé. En ravivant le souvenir de ses parents, elle va découvrir les secrets de cette famille, les non-dits et les hontes…",
+    "date_sortie": "8 avril 2026",
+    "genres": "Drame",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=mJ2L8VNzzws&autoplay=1"
   },
   {
     "titre": "Sauvage",
@@ -231,81 +325,85 @@
       "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRHDXZC/N3X0N05C.jpg",
-    "url": "https://www.amis-du-cinema.com/film/sauvage/"
+    "url": "https://www.amis-du-cinema.com/film/sauvage/",
+    "description": "Au cœur des Cévennes, Anja décide de vivre à l'écart des autres, au milieu des bois. Insaisissable et sauvage, elle bouleverse peu à peu l'équilibre de la vallée et de ses habitants. Sa mère reste son seul lien avec le monde extérieur... D'après une histoire vraie.",
+    "date_sortie": "8 avril 2026",
+    "genres": "Drame, Biographie",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=w1aFEaTrQJo&autoplay=1"
   },
   {
-    "titre": "Scarlet et l’éternité",
-    "realisateur": "Mamoru Hosoda",
-    "duree": "1h52",
+    "titre": "Silent Friend",
+    "realisateur": "Enyedi Ildikó",
+    "duree": "2h27",
     "public": "Tout public",
     "versions": [
       "VO"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR6WIPE/6Q3QX1QF.jpg",
-    "url": "https://www.amis-du-cinema.com/film/scarlet-et-leternite/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRIK3NP/S1Z63J48.jpg",
+    "url": "https://www.amis-du-cinema.com/film/silent-friend/",
+    "description": "Une rencontre de deux rythmes de vie : celui de l’homme et celui de la nature. \"Inspirer - expirer. Environ seize fois par minute pour les humains. Une fois par jour pour les arbres. Voici une histoire dans laquelle ces deux rythmes se rencontrent.",
+    "date_sortie": "1 avril 2026",
+    "genres": "Drame, Histoire",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=5JVpNDQpO08&autoplay=1"
   },
   {
-    "titre": "Sport et résilience – POUR LE MEILLEUR – PAS PEUR DU BONHEUR",
-    "realisateur": "De",
-    "duree": "",
-    "public": "Tout public",
-    "versions": [],
-    "affiche_url": "https://www.amis-du-cinema.com/wp-content/uploads/2026/03/sport-et-resilience-1-225x300.jpg",
-    "url": "https://www.amis-du-cinema.com/film/double-soiree-sport-et-resilience/"
+    "titre": "Sukkwan Island",
+    "realisateur": "Vladimir de Fontenay",
+    "duree": "1h55",
+    "public": "Avertissement",
+    "versions": [
+      "VO"
+    ],
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR34C8Z/14K9PEBN.jpg",
+    "url": "https://www.amis-du-cinema.com/film/sukkwan-island/",
+    "description": "Tom emmène son fils de treize ans vivre une année sur une île isolée dans le Grand Nord. Ce retour à la vie sauvage au cœur d’une nature majestueuse leur permet de se retrouver. Mais les conditions extrêmes et l’isolement mettent leur relation à l’épreuve.",
+    "date_sortie": "29 avril 2026",
+    "genres": "Drame",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=iPJYHh49kFo&autoplay=1"
   },
   {
     "titre": "Super Mario Galaxy Le Film",
-    "realisateur": "Aaron Horvath et Michael Jelenic",
+    "realisateur": "Michael Jelenic et Aaron Horvath",
     "duree": "1h40",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
     "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRCV6JH/T3L0LDZP.jpg",
-    "url": "https://www.amis-du-cinema.com/film/super-mario-galaxy-le-film/"
+    "url": "https://www.amis-du-cinema.com/film/super-mario-galaxy-le-film/",
+    "description": "Suite des aventures du plombier, Mario.",
+    "date_sortie": "1 avril 2026",
+    "genres": "Animation, Familial, Aventure, Fantastique, Action, Comédie",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=BHRN7Oufjw4&autoplay=1"
   },
   {
-    "titre": "Un jour avec mon père",
-    "realisateur": "Akinola Davies Jr.",
-    "duree": "1h33",
-    "public": "Tout public",
-    "versions": [
-      "VO"
-    ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR7JM5Q/XGPTNAG6.jpg",
-    "url": "https://www.amis-du-cinema.com/film/un-jour-avec-mon-pere/"
-  },
-  {
-    "titre": "Une jeunesse indienne",
-    "realisateur": "Neeraj Ghaywan",
-    "duree": "1h59",
-    "public": "Tout public",
-    "versions": [
-      "VO"
-    ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR22BK7/HGG3JYJT.jpg",
-    "url": "https://www.amis-du-cinema.com/film/une-jeunesse-indienne/"
-  },
-  {
-    "titre": "Walter Lapin",
-    "realisateur": "Caroline Origer",
-    "duree": "1h25",
+    "titre": "Une fille en or",
+    "realisateur": "Jean-Luc Gaget",
+    "duree": "1h26",
     "public": "Tout public",
     "versions": [
       "VF"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR765AC/3FBYU05C.jpg",
-    "url": "https://www.amis-du-cinema.com/film/walter-lapin/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR967QC/PRGEYAMM.jpg",
+    "url": "https://www.amis-du-cinema.com/film/une-fille-en-or/",
+    "description": "Clémence manque terriblement de confiance en elle. Un jour, elle décroche un poste dans une société de vidéosurveillance, sous les ordres d'un patron tyrannique. Et si ce job était l’occasion de reprendre sa vie en main et de s’affirmer enfin ?",
+    "date_sortie": "15 avril 2026",
+    "genres": "Comédie, Romance",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=uFOYYTlWUsE&autoplay=1"
   },
   {
-    "titre": "Yellow Letters",
-    "realisateur": "İlker Çatak",
-    "duree": "2h08",
+    "titre": "Vivaldi et moi",
+    "realisateur": "Damiano Michieletto",
+    "duree": "1h50",
     "public": "Tout public",
     "versions": [
       "VO"
     ],
-    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FR514YD/6TSURDZP.jpg",
-    "url": "https://www.amis-du-cinema.com/film/yellow-letters/"
+    "affiche_url": "https://images.monnaie-services.com/movie_poster/240/FRE5245/Y2SQ2BN5.jpg",
+    "url": "https://www.amis-du-cinema.com/film/vivaldi-et-moi/",
+    "description": "Venise du XVIIIe siècle, Cecilia, une violoniste virtuose de 20 ans vit à l'orphelinat Pièta. Malgré son talent, Cecilia sait que le mariage est sa seule échappatoire. Elle rencontre Antonio Vivaldi, un compositeur brillant et ambitieux qui devient son nouveau professeur de violon.",
+    "date_sortie": "29 avril 2026",
+    "genres": "Drame, Histoire, Musique, Biopic, Musical",
+    "bande_annonce_url": "https://www.youtube.com/watch?v=clJE_v1vock&autoplay=1"
   }
 ]
